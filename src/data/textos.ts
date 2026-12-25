@@ -264,7 +264,7 @@ export const conteudoPt: Conteudo = {
     eyebrow: "Produto próprio",
     titulo: "Camilly Suite: um ecossistema, não apps soltas",
     descricao:
-      "Bem-estar e desenvolvimento pessoal num só lugar. Módulos independentes, a mesma conta, os mesmos assistentes de IA. Os três módulos estão em construção — o Growth Petal é o mais adiantado.",
+      "Bem-estar e desenvolvimento pessoal num só lugar. Módulos independentes, a mesma conta, os mesmos assistentes de IA. Os quatro módulos estão em construção — o Growth Petal é o mais adiantado.",
     pilares: [
       { icone: Bot, titulo: "IA que acompanha", descricao: "Buddys que ajustam o plano em tempo real." },
       { icone: Layers, titulo: "Modular", descricao: "Cada módulo vive sozinho e liga-se aos outros." },
@@ -298,8 +298,17 @@ export const conteudoPt: Conteudo = {
         funcionalidades: ["Treinos e planos alimentares", "Grávidas e puerpério", "Check-ins e faturação"],
         cor: "amber",
       },
+      {
+        nome: "Camilly Studio",
+        papel: "Construtor de apps",
+        descricao:
+          "O meu construtor de apps: descreve-se uma app em linguagem natural, vê-se a prévia ao vivo, edita-se o código e guardam-se os projetos — com backend de cada app e ligação à minha AI local, o Dobi. Em construção.",
+        icone: Code2,
+        funcionalidades: ["Prévia ao vivo e código", "Backend de cada app", "AI local Dobi"],
+        cor: "lilac",
+      },
     ],
-    cartao: { total: "3 módulos", verEcossistema: "Ver o ecossistema" },
+    cartao: { total: "4 módulos", verEcossistema: "Ver o ecossistema" },
   },
   outrosProjetos: {
     eyebrow: "Outros projetos",
