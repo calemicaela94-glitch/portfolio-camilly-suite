@@ -300,11 +300,11 @@ export const conteudoPt: Conteudo = {
       },
       {
         nome: "Camilly Studio",
-        papel: "Construtor de apps",
+        papel: "Agente AI",
         descricao:
-          "O meu construtor de apps: descreve-se uma app em linguagem natural, vê-se a prévia ao vivo, edita-se o código e guardam-se os projetos — com backend de cada app e ligação à minha AI local, o Dobi. Em construção.",
-        icone: Code2,
-        funcionalidades: ["Prévia ao vivo e código", "Backend de cada app", "AI local Dobi"],
+          "O meu agente AI: o assistente de inteligência artificial da Camilly que me ajuda a criar, organizar e fazer crescer os projetos e as apps da suite. Em construção.",
+        icone: Bot,
+        funcionalidades: ["Ajuda a criar projetos", "Organiza a suite", "Faz a árvore crescer"],
         cor: "lilac",
       },
     ],
