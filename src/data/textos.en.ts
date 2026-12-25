@@ -133,11 +133,11 @@ export const conteudoEn: Conteudo = {
       },
       {
         nome: "Camilly Studio",
-        papel: "App builder",
+        papel: "AI agent",
         descricao:
-          "My own app builder: describe an app in natural language, see the live preview, edit the code and save your projects — with a backend for each app and a connection to my local AI, Dobi. In progress.",
-        icone: Code2,
-        funcionalidades: ["Live preview and code", "Backend for each app", "Local AI Dobi"],
+          "My AI agent: Camilly's artificial intelligence assistant that helps me create, organise and grow the suite's projects and apps. In progress.",
+        icone: Bot,
+        funcionalidades: ["Helps create projects", "Organises the suite", "Grows the tree"],
         cor: "lilac",
       },
     ],
