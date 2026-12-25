@@ -302,9 +302,9 @@ export const conteudoPt: Conteudo = {
         nome: "Camilly Studio",
         papel: "Agente AI",
         descricao:
-          "O meu agente AI: o teu amigo e organizador de agendas, o assistente de inteligência artificial da Camilly que ajuda a criar e organizar os projetos e as apps da suite. Em construção.",
+          "O meu agente AI: o teu amigo e organizador de agendas, o assistente de inteligência artificial da Camilly que acompanha a tua vida 24/24h. Em construção.",
         icone: Bot,
-        funcionalidades: ["O teu amigo", "Organizador de agendas", "Ajuda a criar projetos"],
+        funcionalidades: ["O teu amigo", "Organizador de agendas", "Acompanha a tua vida 24/24h"],
         cor: "lilac",
       },
     ],
